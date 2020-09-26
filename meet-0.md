@@ -4,11 +4,9 @@ decision:
 - compiler	
 	
 options:
- - zygote
- - graphing / animation
-  - mathematical plots + discrete graphs
- - vim scripts
-  - simplified interface
+  - zygote
+  - graphing / animation
+  - vim scripts
 
 to look for:
  - compatibility with tooling 
