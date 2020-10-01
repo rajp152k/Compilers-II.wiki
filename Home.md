@@ -1,5 +1,3 @@
-Welcome to the Compilers-II wiki!
+Links/resources.
 
-Dumping discussion details here.
-
- - [Meet 0](meet-0)
+* [tools](tools)
