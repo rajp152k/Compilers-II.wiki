@@ -10,7 +10,7 @@ fig a {
     z <- func x [attr list];  
   
     subplot b {  
-   
+    
     }  
 }
 ```
