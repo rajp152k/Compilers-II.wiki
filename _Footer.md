@@ -1,3 +1,3 @@
-* Language Design
-* feature Proposals
-* Misc
+* [Language Design](ld)
+* [feature Proposals](fp)
+* [Misc](M)
