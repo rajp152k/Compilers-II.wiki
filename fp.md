@@ -5,3 +5,6 @@
 
 2. Combining Plots:
 * * subplot mechanism
+
+3. Basic Usage:
+* * Allow the creation of figure templates and reference them with identifiers.
