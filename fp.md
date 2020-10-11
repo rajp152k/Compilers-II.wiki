@@ -4,7 +4,7 @@
 * * interactive plots: html output(check plotly)
 
 2. Combining Plots:
-* * subplot mechanism
+* * subplot mechanism: functionality to produce grids from our separate source files if they wish to.
 
 3. Basic Usage:
 * * Allow the creation of figure templates and reference them with identifiers.
