@@ -1,5 +1,3 @@
-# Tooling
-
 most probable choices we had:
  - PLY/SLY
  - Lark:- using this(see reasons and references below)
